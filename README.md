@@ -16,7 +16,6 @@
   <a href="mailto:kgoel286@gmail.com">
     <img src="https://img.shields.io/badge/Email-0d0d0d?style=flat-square&logo=gmail&logoColor=white" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=khushigoel0101&color=333333&style=flat-square&label=visitors" />
 </p>
 
 ---
