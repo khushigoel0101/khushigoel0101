@@ -96,9 +96,9 @@ retrieval and source citations.
 ---
 
 <p align="center">
-  <img src="./assets/anime-footer.png" width="100%" alt="Nighttime anime illustration" />
+  <img src="./assets/anime-footer.gif" width="350" alt="Falling cherry blossoms" />
 </p>
 
 <p align="center">
-  <code> D E B U G G I N G &nbsp; T H R O U G H &nbsp; L I F E . </code>
+  <code>「 DEBUGGING THROUGH LIFE 」</code>
 </p>
